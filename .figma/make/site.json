@@ -1,0 +1,10 @@
+{
+  "description": "Create and customize website wireframes quickly with intuitive tools designed for designers and developers to streamline project planning.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

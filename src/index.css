@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --color-background: #f7f6f2;
+  --color-foreground: #0d1b0f;
+  --color-card: #ffffff;
+  --color-card-foreground: #0d1b0f;
+  --color-primary: #00703C;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #e8f2ec;
+  --color-secondary-foreground: #00703C;
+  --color-muted: #e2e0d9;
+  --color-muted-foreground: #6b6b5e;
+  --color-accent: #B3A369;
+  --color-accent-foreground: #0d1b0f;
+  --color-border: #d4d2c9;
+  --color-ring: #00703C;
+  --radius: 6px;
+  --font-sans: 'Instrument Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-muted); border-radius: 2px; }
